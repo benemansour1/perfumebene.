@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+   background:
+    linear-gradient(
+      rgba(5, 15, 35, 0.85),
+      rgba(5, 15, 35, 0.85)
+    ),
+    url("images/background-hero.png");
+  color: white;
+   background-size: cover;
+  background-position: center;
+  background-attachment: scroll
+}
+
+/* navbar */
+.navbar {
+  padding: 20px 40px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.nav-logo {
+  width: 150px;
+  height: auto;
+}
+
+
+
+.logo a {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+/* content */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 300px;
+  min-height: 80vh;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.card {
+
+  width: 350px;
+  height: auto;
+  text-decoration: none;
+  color: #ffff;
+  text-align: center;
+  position: relative;
+  transition: transform 0.6s cubic-bezier(.19,1,.22,1);
+  will-change: transform;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+
+/* الصورة فقط */
+.card-img {
+  width: 350px;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    position: relative;
+  overflow: hidden;
+  transition: transform 0.6s cubic-bezier(.19,1,.22,1),
+              box-shadow 0.6s cubic-bezier(.19,1,.22,1);
+
+  
+}
+
+/* ====== CARD BASE ====== */
+.card {
+  position: relative;
+  transition: transform 0.6s cubic-bezier(.19,1,.22,1);
+  will-change: transform;
+}
+
+/* ====== IMAGE ====== */
+.card-img {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.6s cubic-bezier(.19,1,.22,1),
+              box-shadow 0.6s cubic-bezier(.19,1,.22,1);
+              backdrop-filter: blur(6px);
+}
+
+/* ====== LIGHT SHINE ====== */
+.card-img::before {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -120%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    120deg,
+    transparent 30%,
+    rgba(255,255,255,0.35),
+    transparent 70%
+  );
+  transform: rotate(25deg);
+  transition: 0.8s;
+  pointer-events: none;
+}
+
+.card:hover {
+  transform: translateY(-14px) scale(1.05);
+}
+
+
+.card:hover .card-img {
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.45),
+    0 0 35px rgba(255,200,120,0.35);
+}
+
+.card:hover .card-img::before {
+  top: 120%;
+  left: 120%;
+}
+
+
+/* صورك */
+.card-img.men {
+  background-image: url("/images/mensphoto.png");
+}
+
+.card-img.women {
+  background-image: url("/images/womansphoto.png");
+}
+
+/* النص تحت الصورة */
+.card h3 {
+  font-size: 25px;
+  font-weight: 600;
+  font-weight: bold;
+  transition: transform 0.4s ease, letter-spacing 0.4s ease;
+}
+
+
+/* ====== ENTRANCE BASE ====== */
+.animate {
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  animation: enter 1s cubic-bezier(.19,1,.22,1) forwards;
+}
+
+/* ====== DELAYS ====== */
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.45s; }
+.delay-3 { animation-delay: 0.7s; }
+
+/* ====== KEYFRAMES ====== */
+@keyframes enter {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+
+
+@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px;
+  }
+
+  .box {
+    width: 100%;
+    max-width: 320px;
+    height: 180px;
+  }
+
+  .box span {
+    font-size: 20px;
+  }
+
+  .nav-logo {
+    width: 120px;
+  }
+}

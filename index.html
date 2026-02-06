@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عطور | بيني</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+
+  <!-- Header -->
+<header class="navbar">
+  <div class="container nav-content">
+
+    <img src="images/logobene.png" alt="عطور بيني" class="nav-logo reveal">
+
+    <nav>
+      <a class="reveal" href="/index.html">الرئيسية</a>
+      <a class="reveal" href="perfumemansandwomans.html">العطور</a>
+      <a class="reveal" href="about.html">من نحن</a>
+      <a class="reveal" href="contact.html" class="nav-btn">تواصل معنا</a>
+    </nav>
+
+  </div>
+</header>
+
+
+  <main>
+
+    <!-- Hero -->
+   <section class="hero">
+  <div class="container hero-content">
+
+    
+
+
+
+    <h1 class="reveal">عطور فاخرة بسعر منطقي</h1>
+    <p class="reveal">اختيارات مميزة تناسب ذوقك</p>
+    <a href="#products" class="btn primary reveal">تسوّق الآن</a>
+  </div>
+</section>
+
+
+
+    <!-- Products -->
+    <section id="products" class="products">
+
+  <div class="container">
+    <h2 class="section-title reveal">منتجاتنا</h2>
+    <p class="section-desc reveal"> العطور الاكثر طلبا  </p>
+
+    <div class="products-grid ">
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/perfume1.jpg" alt="عطر رجالي">
+        <h3>عطر رجالي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/perfume2.jpg" alt="عطر رجالي">
+        <h3>عطر رجالي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/perfume3.jpg" alt="عطر رجالي">
+        <h3>عطر رجالي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/perfume4.jpg" alt="عطر رجالي">
+        <h3>عطر رجالي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/wperfumemens1.jpg" alt="عطر نسائي">
+        <h3>عطر نسائي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/wperfumemens2.jpg" alt="عطر نسائي">
+        <h3>عطر نسائي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/wperfumemens3.jpg" alt="عطر نسائي">
+        <h3>عطر نسائي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+      <div class="products-card reveal">
+        <img src="images/headerphotos/wperfumemens4.jpg" alt="عطر نسائي">
+        <h3>عطر نسائي</h3>
+        <p class="price">120₪</p>
+        <a href="https://wa.me/972508673615" class="order-btn">اطلب الآن</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="features reveal">
+    <div class="feature">🚚 توصيل سريع</div>
+    <div class="feature">💎 جودة مضمونة</div>
+    <div class="feature">📞 دعم واتساب</div>
+</section>
+<div class="contact-section reveal">
+<div class="contact-actions">
+  <a href="https://wa.me/972508673615" target="_blank" class="contact-btn whatsapp">
+    تواصل عبر واتساب
+  </a>
+
+  <a href="https://www.instagram.com/bene_mansour/" target="_blank" class="contact-btn instagram">
+    تواصل عبر انستغرام
+  </a>
+</div>
+
+</div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col reveal">
+      <h4>عطور بيني</h4>
+      <p>عطور فاخرة بسعر منطقي</p>
+    </div>
+
+  </div>
+
+  <div class="footer-col center reveal">
+      <p>🚚 توصيل لجميع المناطق</p>
+    </div>
+<p class="small reveal">
+  موقع تجريبي لعرض المهارات   
+</p>
+
+  <p class="small reveal">© 2026 جميع الحقوق محفوظة</p>
+
+</footer>
+
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+
+      // delay احترافي واحد واحد
+      entry.target.style.transitionDelay = (index * 120) + "ms";
+
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+reveals.forEach(el => observer.observe(el));
+</script>
+
+
+
+
+</body>
+</html>

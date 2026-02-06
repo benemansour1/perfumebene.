@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تواصل معنا | عطور بيني</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/contact.css">
+</head>
+<body>
+
+  <!-- Logo -->
+  <a href="/index.html" class="top-logo reveal">
+    <img src="/images/logobene.png" alt="عطور بيني">
+  </a>
+
+  <!-- Hero -->
+  <section class="contact-hero">
+    <div class="overlay"></div>
+
+    <div class="contact-box">
+      <h1 class="reveal">تواصل معنا</h1>
+      <p class="reveal">يسعدنا تواصلك معنا في أي وقت</p>
+
+      <div class="contact-actions">
+        <a href="https://www.instagram.com/bene_mansour/" target="_blank" class="btn reveal">Instagram</a>
+        <a href="https://wa.me/972508673615" class="btn reveal" target="_blank">WhatsApp</a>
+        <a href="/mine/project/index.html" class="btn outline reveal">الرجوع للصفحة الرئيسية</a>
+        <p class="contact-note reveal">
+  موقع تجريبي لعرض المهارات وبناء مواقع احترافية
+</p>
+
+      </div>
+    </div>
+  </section>
+
+  <script>
+const reveals = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+
+      // delay احترافي واحد واحد
+      entry.target.style.transitionDelay = (index * 120) + "ms";
+
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+reveals.forEach(el => observer.observe(el));
+</script>
+
+
+</body>
+</html>

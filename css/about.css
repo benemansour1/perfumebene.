@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Tajawal", Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #222;
+  line-height: 1.8;
+  font-size: 16px;
+
+}
+
+
+/* Header */
+.simple-header {
+  background: #111;
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.simple-header {
+  background: #111;
+  color: #fff;
+  padding: 70px 20px 40px;
+  text-align: center;
+}
+
+
+/* Main */
+.about-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.about-card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+  padding-right: 18px;
+  list-style: disc;
+}
+
+
+.about-card h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.about-card ul {
+  padding-right: 20px;
+}
+
+.about-card li {
+  margin-bottom: 10px;
+}
+
+/* Note */
+.about-note {
+  background: #fff3cd;
+  color: #856404;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.simple-footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+  font-size: 0.9rem;
+}
+
+
+/* الحالة قبل الظهور */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px) scale(.96);
+  filter: blur(6px);
+  transition: 
+    opacity .7s ease,
+    transform .7s cubic-bezier(.19,1,.22,1),
+    filter .7s ease;
+}
+
+/* بعد الظهور */
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+  .simple-header h1 {
+    font-size: 2rem;
+  }
+
+  .about-card {
+    padding: 25px;
+  }
+}
+
+.top-logo {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 1000;
+}
+
+.top-logo img {
+  width: 90px;
+}
+
+@media (min-width: 768px) {
+  .top-logo img {
+    width: 130px;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .simple-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .about-container {
+    margin: 40px auto;
+  }
+
+  .about-note {
+    font-size: 0.85rem;
+    padding: 15px;
+  }
+
+}
+

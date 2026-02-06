@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>من نحن | عطور بيني</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/about.css">
+</head>
+<body>
+
+    <a href="/index.html" class="top-logo reveal">
+    <img src="/images/logobene.png" alt="عطور بيني">
+  </a>
+
+  <header class="simple-header">
+    <h1 class="reveal">من نحن</h1>
+  </header>
+
+  <main class="about-container">
+
+    <section class="about-card reveal">
+      <h2>ليش هذا الموقع موجود؟</h2>
+      <p>
+        هذا الموقع هو أول مشروع ويب قمت ببنائه من الصفر بالكامل،
+        هدفه عرض مستوى عملي في تصميم وتنسيق المواقع أمام الزبائن
+        وأصحاب المشاريع.
+      </p>
+    </section>
+
+    <section class="about-card reveal">
+      <h2>شو اللي يميّز هذا الموقع؟</h2>
+      <ul>
+        <li>تصميم نظيف وبسيط يركّز على تجربة المستخدم</li>
+        <li>متجاوب مع جميع أحجام الشاشات</li>
+        <li>مبني باستخدام HTML و CSS بدون قوالب جاهزة</li>
+        <li>قابل للتطوير لمتجر حقيقي أو موقع تجاري كامل</li>
+      </ul>
+    </section>
+
+    <section class="about-card reveal">
+      <h2>رسالة للزبائن</h2>
+      <p>
+        هذا المشروع يعكس طريقة عملي واهتمامي بالتفاصيل.
+        إذا أعجبك الشكل والتنظيم، فأنا قادر على تنفيذ مواقع مشابهة
+        حسب طلبك واحتياجك.
+      </p>
+    </section>
+
+    <section class="about-note reveal" >
+      <p>
+        ⚠️ هذا الموقع تجريبي لعرض المهارات فقط، وليس متجرًا رسميًا للبيع.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="simple-footer reveal">
+    <p>© 2026 — موقع تجريبي لعرض المهارات</p>
+  </footer>
+
+  <script>
+const reveals = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+
+      // delay احترافي واحد واحد
+      entry.target.style.transitionDelay = (index * 120) + "ms";
+
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

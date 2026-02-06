@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>عطور نسائيه</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/womansperfume.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <a href="/index.html"><img src="/images/logobene.png" alt="logo" class="logoimg reveal"></a>
+  </div>
+</header>
+
+<section class="page-title reveal">
+  <h1>العطور النسائيه</h1>
+  <p>اختيارات فاخرة بعناية</p>
+</section>
+
+<main class="products">
+
+  <div class="card reveal">
+    <img src="/images/womansperfume/wperfumedigioia.jpg" alt="Di Gioia">
+    <div class="info">
+      <h3>Di Gioia</h3>
+      <p class="price">₪420</p>
+      <a href="/details-w/perfume-w-details1.html" class="btn">عرض العطر</a>
+
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <img src="/images/womansperfume/wperfumechancechanel.jpg" alt="Chance Chanel">
+    <div class="info">
+      <h3>Chance Chanel</h3>
+      <p class="price">₪450</p>
+      <a href="/details-w/perfume-w-details2.html" class="btn">عرض العطر</a>
+
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <img src="/images/womansperfume/wperfumechanel.jpg" alt="Chanel">
+    <div class="info">
+      <h3>Chanel</h3>
+      <p class="price">₪390</p>
+      <a href="/details-w/perfume-w-details3.html" class="btn">عرض العطر</a>
+
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <img src="/images/womansperfume/wperfumereddiamond.jpg" alt="Red Diamond">
+    <div class="info">
+      <h3>Red Diamond</h3>
+      <p class="price">₪410</p>
+      <a href="/details-w/perfume-w-details4.html" class="btn">عرض العطر</a>
+
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <img src="/images/womansperfume/mperfumevalentino.jpg" alt="Valentino">
+    <div class="info">
+      <h3>Valentino</h3>
+      <p class="price">₪370</p>
+      <a href="/details-w/perfume-w-details6.html" class="btn">عرض العطر</a>
+
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <img src="/images/womansperfume/wperfumeyouinfinety.jpg" alt="Infinety">
+    <div class="info">
+      <h3>Infinety</h3>
+      <p class="price">₪400</p>
+      <a href="/details-w/perfume-w-details5.html" class="btn">عرض العطر</a>
+
+    </div>
+  </div>
+
+</main>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+
+      // delay احترافي واحد واحد
+      entry.target.style.transitionDelay = (index * 120) + "ms";
+
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+reveals.forEach(el => observer.observe(el));
+</script>
+
+
+</body>
+</html>

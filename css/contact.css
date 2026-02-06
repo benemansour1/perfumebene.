@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Tajawal", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* Logo */
+.top-logo {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 1000;
+}
+
+.top-logo img {
+  width: 95px;
+}
+
+@media (min-width: 768px) {
+  .top-logo img {
+    width: 150px;
+  }
+}
+
+
+/* Hero */
+.contact-hero {
+  position: relative;
+  min-height: 100vh;
+  background: url("/images/background-hero.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+/* Box */
+.contact-box {
+  position: relative;
+  background: rgba(0,0,0,0.55);
+  padding: 30px 20px;
+  border-radius: 18px;
+  text-align: center;
+  color: #fff;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+
+.contact-box h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.contact-box p {
+  color: #ddd;
+  margin-bottom: 35px;
+}
+
+/* Buttons */
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.btn {
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  color: #000;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  
+}
+
+.contact-note {
+  font-size: 0.8rem;
+  color: #ccc;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
+@media (max-width: 480px) {
+
+  .contact-box h1 {
+    font-size: 1.6rem;
+  }
+
+  .contact-box p {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+
+}
+
+
+/* الحالة قبل الظهور */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px) scale(.96);
+  filter: blur(6px);
+  transition: 
+    opacity .7s ease,
+    transform .7s cubic-bezier(.19,1,.22,1),
+    filter .7s ease;
+}
+
+/* بعد الظهور */
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+
+
+
+
+
